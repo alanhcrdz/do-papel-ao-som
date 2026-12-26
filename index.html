@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Do papel ao som | Seu louvor com voz e arranjo</title>
+<meta name="description" content="Uma ideia, uma letra ou um áudio de celular pode virar uma demo. Ouça a guia e a versão com voz e arranjo e peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#082828">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Do papel ao som | Como soaria o seu louvor?">
+<meta property="og:description" content="Ouça como uma gravação de celular vira uma demo com voz e arranjo. Você pode começar só com uma ideia.">
+<!-- Após publicar, substitua o caminho abaixo pela URL completa da imagem no GitHub Pages. -->
+<meta property="og:image" content="assets/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fones sobre um caderno de composição">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#E9B64D;--ivory:#F5EBDD;--ink:#082828;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--ivory);font:17px/1.6 system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.brand{font:500 1em/1.12 var(--serif);letter-spacing:-.035em}
+h1{font-size:clamp(40px,9.7vw,65px);max-width:18ch}
+h2{font-size:clamp(34px,4vw,50px);margin-bottom:18px}
+h3{font-size:26px}
+em{color:var(--gold)}
+a{color:inherit;text-decoration:none}
+a,button,input,summary{touch-action:manipulation;cursor:pointer}
+:focus-visible{outline:3px solid #48bddd;outline-offset:5px}
+.wrap{width:min(1120px,89%);margin:auto}
+section{padding:64px 0}
+header{background:#061f20;border-bottom:1px solid #ffffff20}
+nav,.brand,.btn,.actions,.controls,footer .wrap{display:flex;align-items:center}
+nav,footer .wrap{justify-content:space-between;min-height:74px}
+.brand{gap:10px;font-size:23px;white-space:nowrap}
+svg{width:21px;height:21px;fill:currentColor;flex:none}
+.brand svg{width:34px;height:36px;color:var(--gold)}
+.links{display:none}
+nav>a:last-child{font-size:14px;color:var(--gold);padding:10px 0;font-weight:600}
+#inicio{position:relative;isolation:isolate;padding:0;background:#061f20}
+#inicio img,#inicio:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 65%;z-index:-2}
+#inicio:after{content:"";z-index:-1;background:linear-gradient(0deg,#061f20 0%,#061f20ed 45%,transparent 85%)}
+.intro{padding:235px 0 40px}
+.intro p{max-width:510px;margin:21px 0 27px;color:#e1e6de}
+.actions{gap:12px;flex-wrap:wrap}
+.btn{gap:10px;justify-content:center;background:var(--gold);color:#132921;font-size:16px;font-weight:650;border-radius:40px;padding:15px 23px;min-height:55px;width:100%;text-align:center}
+.outline{background:#09252699;color:var(--ivory);border:1px solid #faf0dc85}
+.btn:hover,button:hover{filter:brightness(1.12)}
+.kicker{display:flex;align-items:center;gap:13px;text-transform:uppercase;font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--gold);margin-bottom:15px}
+.kicker:before{content:"";width:34px;height:1px;background:currentColor}
+#ouvir{text-align:center;background:#0c3131;padding-top:48px}
+#ouvir .wrap>p,.note,footer{color:#c0cfca}
+.grid,.split,.steps{display:grid;gap:20px}
+.grid{margin:32px 0 16px;text-align:left}
+article{border:1px solid #ffffff30;border-radius:20px;background:#143d3c;padding:24px}
+article:last-child{border-color:#e9b64d99}
+article small{display:block;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.18em;margin-bottom:7px}
+.controls{gap:18px;margin-top:22px}
+button{border:0;background:var(--ivory);color:var(--ink);width:60px;height:60px;flex:none;border-radius:100%;display:grid;place-items:center}
+article:last-child button{background:var(--gold)}
+.track{flex:1;min-width:0}
+.wave{height:47px;position:relative;background:linear-gradient(to right,var(--gold) var(--pos,0%),#c3d5cf88 var(--pos,0%));mask:var(--bars) center/100% 100% no-repeat;-webkit-mask:var(--bars) center/100% 100% no-repeat}
+input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0}
+.seek{position:relative}
+.seek:focus-within{outline:2px solid #8bdce2}
+.times{display:flex;justify-content:space-between;font-size:13px;font-variant-numeric:tabular-nums}
+.note{font-size:14px}
+.light{background:var(--ivory);color:var(--ink)}
+.light .kicker{color:#855719}
+.split{align-items:center;gap:38px}
+.split img{width:100%;aspect-ratio:1.16;object-fit:cover;border-radius:20px}
+ul{list-style:none;padding:0;margin:0}
+li{padding:15px 0 15px 32px;position:relative;border-bottom:1px solid #14363233}
+li:before{content:"✦";position:absolute;left:0;color:#98681e}
+.steps{margin:32px 0}
+.steps div{border-top:1px solid #ffffff40;padding-top:15px}
+.steps b{font:italic 28px var(--serif);color:var(--gold)}
+.steps h3{margin:10px 0}
+.steps p,#processo aside{color:#cbdbd5}
+aside{border-left:2px solid var(--gold);padding-left:20px;font-size:16px}
+details{border-bottom:1px solid #17342e40}
+summary{list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:20px 0;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:26px Georgia}
+details[open] summary:after{content:"−"}
+details p{padding-bottom:20px}
+#contato{text-align:center;padding:80px 0}
+#contato .btn{margin:26px auto 0}
+footer{background:#061f20;padding:24px 0 110px;font-size:14px}
+footer .wrap{flex-direction:column;gap:12px;text-align:center}
+#fixo{position:fixed;bottom:0;left:0;right:0;background:#061f20f5;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:5}
+@media(max-width:759px){html{scroll-padding-bottom:94px}#fixo a{font-size:15px;padding:12px 6px}}
+@media(min-width:760px){
+#fixo{display:none}.btn{width:auto}.brand{font-size:27px}.links{display:flex;gap:24px;font-size:15px}.links a:hover{color:var(--gold)}
+.intro{padding:78px 0 90px;width:61%}
+#inicio img{width:55%;left:auto;object-position:50% 69%}
+#inicio:after{background:linear-gradient(90deg,#061f20 45%,transparent 78%)}
+.grid,.split{grid-template-columns:1fr 1fr}.split{gap:7%}
+.steps{grid-template-columns:repeat(3,1fr);gap:4%}
+section{padding:86px 0}
+article{padding:30px}
+#faq .wrap{max-width:840px}
+#contato .btn{width:fit-content}
+footer{padding:10px 0}footer .wrap{flex-direction:row}
+}
+@media(min-width:1000px){h1{font-size:clamp(62px,5.3vw,75px)}.intro p{font-size:19px}.links{gap:38px;margin-left:auto;margin-right:40px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+[hidden]{display:none}audio{max-width:100%}@media(max-width:759px){#inicio img{height:335px;object-position:50% 80%}#inicio:after{height:336px;background:linear-gradient(transparent 45%,#061f20 99%)}.intro{padding-top:276px}}@media(min-width:760px) and (max-width:900px){.links{gap:13px;font-size:13px}.brand{font-size:22px}}@media(min-width:760px){h1 em{display:block}}nav>a:last-child{display:flex;align-items:center;gap:5px}</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 36 36"><path d="M2 15v6m6-12v18m6-24v30m6-23v16m6-20v24m6-16v8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3L21 12 6 21Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.6 17.5A10 10 0 1 1 7 20.7L2 22Z"/><path d="M7 7Q8 6 9 7l1.3 3-1 1.4Q10 14 13 15l1.4-1.6 3 1.4q.7 3-3 3Q7 16 6.5 9Z"/></symbol>
+</svg>
+<header><nav class="wrap" aria-label="Principal">
+<a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#logo"/></svg>Do papel ao som</a>
+<div class="links"><a href="#ouvir">Antes e depois</a><a href="#processo">Como funciona</a><a href="#faq">Dúvidas</a></div>
+<a href="https://wa.me/5531993746443?text=Oi%2C%20tenho%20uma%20letra%20e%20quero%20uma%20demo%20do%20meu%20louvor">WhatsApp <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18L18 6M7 6h11v11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></nav></header>
+<main>
+<section id="inicio">
+<img src="assets/janela.jpg" alt="Violão apoiado numa cadeira à luz da janela" fetchpriority="high">
+<div class="wrap"><div class="intro">
+<div class="kicker">Produção de demos</div>
+<h1>Como soaria o seu louvor <em>com voz e arranjo?</em></h1>
+<p>Preparo demos para compositores, cantores e quem sonha com uma música própria. Pode começar com uma ideia, um assobio ou um áudio do celular.</p>
+<div class="actions"><a class="btn" href="#ouvir"><svg aria-hidden="true"><use href="#play"/></svg>Ouvir a comparação</a>
+<a class="btn outline" href="https://wa.me/5531993746443?text=Oi%2C%20tenho%20uma%20letra%20e%20quero%20uma%20demo%20do%20meu%20louvor"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div>
+</div></div></section>
+<section id="ouvir"><div class="wrap">
+<h2>Antes e <em>depois</em></h2>
+<p>Ouça cada guia e compare com a demo que preparei com voz e arranjo.</p>
+<div class="kicker" style="margin:32px 0 0">Música 01</div>
+<div class="grid" role="group" aria-label="Música 01" style="margin-top:14px">
+<article aria-label="O áudio que chegou"><small>ANTES</small><h3>O áudio que chegou</h3>
+<audio src="assets/guia.mp3" aria-label="O áudio que chegou" controls preload="metadata"></audio>
+<div class="controls" hidden><button type="button" aria-label="Reproduzir O áudio que chegou"><svg aria-hidden="true"><use href="#play"/></svg></button>
+<div class="track"><div class="seek"><div class="wave" style="--bars:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48cGF0aCBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiIGQ9Ik0wIDQzdjE0TTUgMzB2NDBNMTAgMjR2NTJNMTUgMjV2NTBNMjAgMzR2MzJNMjUgNDV2MTBNMzAgNDV2MTBNMzUgNDN2MTRNNDAgMzF2MzhNNDUgMnY5Nk01MCAxMXY3OE01NSAxN3Y2Nk02MCAyNXY1ME02NSAyMHY2ME03MCAyNnY0OE03NSAyMnY1Nk04MCAyMHY2ME04NSAxOHY2NE05MCAyMnY1Nk05NSAyM3Y1NE0xMDAgMjF2NThNMTA1IDIwdjYwTTExMCAyMXY1OE0xMTUgMTh2NjRNMTIwIDIwdjYwTTEyNSAyMXY1OE0xMzAgMjB2NjBNMTM1IDE5djYyTTE0MCAxN3Y2Nk0xNDUgMjF2NThNMTUwIDI1djUwTTE1NSAyNXY1ME0xNjAgMTh2NjRNMTY1IDIxdjU4TTE3MCAyNnY0OE0xNzUgMjN2NTRNMTgwIDE5djYyTTE4NSAyMHY2ME0xOTAgMTh2NjRNMTk1IDE3djY2TTIwMCAxOXY2Mk0yMDUgMjV2NTBNMjEwIDI4djQ0TTIxNSAyNHY1Mk0yMjAgMTl2NjJNMjI1IDIydjU2TTIzMCAxN3Y2Nk0yMzUgMjB2NjBNMjQwIDI1djUwTTI0NSAxOXY2Mk0yNTAgMjF2NThNMjU1IDIxdjU4TTI2MCAyMXY1OE0yNjUgMTl2NjJNMjcwIDE2djY4TTI3NSAyMXY1OE0yODAgMjN2NTRNMjg1IDIwdjYwTTI5MCAxOHY2NE0yOTUgMjF2NThNMzAwIDIydjU2TTMwNSAyMHY2ME0zMTAgMjB2NjBNMzE1IDE4djY0TTMyMCAxOHY2NE0zMjUgMTh2NjRNMzMwIDE4djY0TTMzNSAyMnY1Nk0zNDAgMjB2NjBNMzQ1IDE3djY2TTM1MCAxOHY2NE0zNTUgMjB2NjBNMzYwIDIydjU2TTM2NSAyNHY1Mk0zNzAgMjh2NDRNMzc1IDI4djQ0TTM4MCAyOXY0Mk0zODUgMzJ2MzZNMzkwIDM3djI2TTM5NSAzN3YyNiIvPjwvc3ZnPg==)"></div>
+<input aria-label="Posição do áudio — O áudio que chegou" type="range" min="0" max="24.7535" step="0.1" value="0"></div>
+<div class="times"><span class="now">0:00</span><span class="total"></span></div></div></div>
+<div role="status"></div></article>
+<article aria-label="A demo pronta"><small>DEPOIS</small><h3>A demo pronta</h3>
+<audio src="assets/demo-pronta.mp3" aria-label="A demo pronta" controls preload="metadata"></audio>
+<div class="controls" hidden><button type="button" aria-label="Reproduzir A demo pronta"><svg aria-hidden="true"><use href="#play"/></svg></button>
+<div class="track"><div class="seek"><div class="wave" style="--bars:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48cGF0aCBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiIGQ9Ik0wIDd2ODZNNSAxMnY3Nk0xMCA3djg2TTE1IDl2ODJNMjAgMTN2NzRNMjUgMTh2NjRNMzAgMTV2NzBNMzUgMTJ2NzZNNDAgMTB2ODBNNDUgOXY4Mk01MCA3djg2TTU1IDl2ODJNNjAgMTB2ODBNNjUgMTF2NzhNNzAgMTF2NzhNNzUgMTJ2NzZNODAgMTF2NzhNODUgMTJ2NzZNOTAgMTJ2NzZNOTUgMTB2ODBNMTAwIDEzdjc0TTEwNSA4djg0TTExMCAxMXY3OE0xMTUgMTB2ODBNMTIwIDl2ODJNMTI1IDExdjc4TTEzMCA2djg4TTEzNSAxMHY4ME0xNDAgMTB2ODBNMTQ1IDEydjc2TTE1MCAxM3Y3NE0xNTUgMTJ2NzZNMTYwIDEwdjgwTTE2NSAxMnY3Nk0xNzAgMTN2NzRNMTc1IDE1djcwTTE4MCAxNHY3Mk0xODUgMTJ2NzZNMTkwIDExdjc4TTE5NSA3djg2TTIwMCA5djgyTTIwNSAxMXY3OE0yMTAgMTB2ODBNMjE1IDEydjc2TTIyMCAxNnY2OE0yMjUgMTd2NjZNMjMwIDExdjc4TTIzNSAxMHY4ME0yNDAgMTF2NzhNMjQ1IDZ2ODhNMjUwIDR2OTJNMjU1IDExdjc4TTI2MCAxMnY3Nk0yNjUgM3Y5NE0yNzAgOXY4Mk0yNzUgMTR2NzJNMjgwIDh2ODRNMjg1IDZ2ODhNMjkwIDh2ODRNMjk1IDEzdjc0TTMwMCA5djgyTTMwNSAydjk2TTMxMCA5djgyTTMxNSAxNHY3Mk0zMjAgOHY4NE0zMjUgM3Y5NE0zMzAgOXY4Mk0zMzUgMTB2ODBNMzQwIDV2OTBNMzQ1IDN2OTRNMzUwIDZ2ODhNMzU1IDd2ODZNMzYwIDV2OTBNMzY1IDd2ODZNMzcwIDV2OTBNMzc1IDl2ODJNMzgwIDZ2ODhNMzg1IDR2OTJNMzkwIDV2OTBNMzk1IDEydjc2Ii8+PC9zdmc+)"></div>
+<input aria-label="Posição do áudio — A demo pronta" type="range" min="0" max="39.34575" step="0.1" value="0"></div>
+<div class="times"><span class="now">0:00</span><span class="total"></span></div></div></div>
+<div role="status"></div></article>
+
+</div>
+<div class="kicker" style="margin:32px 0 0">Música 02</div>
+<div class="grid" role="group" aria-label="Música 02" style="margin-top:14px">
+<article aria-label="O áudio que chegou"><small>ANTES</small><h3>O áudio que chegou</h3>
+<audio src="assets/guia-cliente.mp3" aria-label="O áudio que chegou" controls preload="metadata"></audio>
+<div class="controls" hidden><button type="button" aria-label="Reproduzir O áudio que chegou"><svg aria-hidden="true"><use href="#play"/></svg></button>
+<div class="track"><div class="seek"><div class="wave" style="--bars:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48cGF0aCBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiIGQ9Ik0wIDI5djQyTTUgMzF2MzhNMTAgMnY5Nk0xNSAxN3Y2Nk0yMCAyMXY1OE0yNSAxNXY3ME0zMCAyMHY2ME0zNSAyMHY2ME00MCAyNnY0OE00NSAyOHY0NE01MCAzOHYyNE01NSA0MXYxOE02MCAxN3Y2Nk02NSAxNXY3ME03MCAyMHY2ME03NSAxMHY4ME04MCAyMHY2ME04NSAyNHY1Mk05MCAyOXY0Mk05NSAzMnYzNk0xMDAgMzd2MjZNMTA1IDM5djIyTTExMCAxOHY2NE0xMTUgMjJ2NTZNMTIwIDI0djUyTTEyNSAxN3Y2Nk0xMzAgMjl2NDJNMTM1IDMxdjM4TTE0MCAzM3YzNE0xNDUgMzZ2MjhNMTUwIDQxdjE4TTE1NSAyNnY0OE0xNjAgMjJ2NTZNMTY1IDI4djQ0TTE3MCAyOXY0Mk0xNzUgMTZ2NjhNMTgwIDI3djQ2TTE4NSAzMnYzNk0xOTAgMzJ2MzZNMTk1IDIydjU2TTIwMCAxNnY2OE0yMDUgMjJ2NTZNMjEwIDEzdjc0TTIxNSAxM3Y3NE0yMjAgMjN2NTRNMjI1IDI0djUyTTIzMCAzMnYzNk0yMzUgMzV2MzBNMjQwIDM3djI2TTI0NSA0MHYyME0yNTAgNDF2MThNMjU1IDIydjU2TTI2MCAxOHY2NE0yNjUgMTZ2NjhNMjcwIDEwdjgwTTI3NSAxMHY4ME0yODAgMjd2NDZNMjg1IDI5djQyTTI5MCAzMHY0ME0yOTUgMzZ2MjhNMzAwIDQwdjIwTTMwNSA0MXYxOE0zMTAgMTZ2NjhNMzE1IDExdjc4TTMyMCAyMXY1OE0zMjUgMjR2NTJNMzMwIDMwdjQwTTMzNSAzN3YyNk0zNDAgMzZ2MjhNMzQ1IDI3djQ2TTM1MCAyMXY1OE0zNTUgMTd2NjZNMzYwIDE5djYyTTM2NSAyM3Y1NE0zNzAgMjh2NDRNMzc1IDI2djQ4TTM4MCAzMXYzOE0zODUgMzV2MzBNMzkwIDM3djI2TTM5NSAzOXYyMiIvPjwvc3ZnPg==)"></div>
+<input aria-label="Posição do áudio — O áudio que chegou" type="range" min="0" max="33.05975" step="0.1" value="0"></div>
+<div class="times"><span class="now">0:00</span><span class="total"></span></div></div></div>
+<div role="status"></div></article>
+<article aria-label="A demo pronta"><small>DEPOIS</small><h3>A demo pronta</h3>
+<audio src="assets/demo-cantada.mp3" aria-label="A demo pronta" controls preload="metadata"></audio>
+<div class="controls" hidden><button type="button" aria-label="Reproduzir A demo pronta"><svg aria-hidden="true"><use href="#play"/></svg></button>
+<div class="track"><div class="seek"><div class="wave" style="--bars:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48cGF0aCBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjMiIGQ9Ik0wIDEydjc2TTUgN3Y4Nk0xMCA3djg2TTE1IDh2ODRNMjAgMTF2NzhNMjUgMTV2NzBNMzAgMTB2ODBNMzUgMTJ2NzZNNDAgOXY4Mk00NSAxMXY3OE01MCAxMHY4ME01NSAxMHY4ME02MCA5djgyTTY1IDEydjc2TTcwIDExdjc4TTc1IDEwdjgwTTgwIDEzdjc0TTg1IDEwdjgwTTkwIDl2ODJNOTUgOXY4Mk0xMDAgOHY4NE0xMDUgMTF2NzhNMTEwIDEzdjc0TTExNSAxM3Y3NE0xMjAgMTJ2NzZNMTI1IDExdjc4TTEzMCAxMXY3OE0xMzUgOXY4Mk0xNDAgMTF2NzhNMTQ1IDEzdjc0TTE1MCAyMHY2ME0xNTUgOXY4Mk0xNjAgOHY4NE0xNjUgMTJ2NzZNMTcwIDEwdjgwTTE3NSA5djgyTTE4MCAxMXY3OE0xODUgMTB2ODBNMTkwIDh2ODRNMTk1IDh2ODRNMjAwIDEzdjc0TTIwNSAxMHY4ME0yMTAgMTB2ODBNMjE1IDh2ODRNMjIwIDEwdjgwTTIyNSAxMHY4ME0yMzAgMTV2NzBNMjM1IDE0djcyTTI0MCAxMHY4ME0yNDUgMTJ2NzZNMjUwIDEwdjgwTTI1NSA4djg0TTI2MCA1djkwTTI2NSA1djkwTTI3MCA2djg4TTI3NSA1djkwTTI4MCA0djkyTTI4NSA5djgyTTI5MCA5djgyTTI5NSA4djg0TTMwMCA4djg0TTMwNSA4djg0TTMxMCA2djg4TTMxNSA2djg4TTMyMCA0djkyTTMyNSAxMnY3Nk0zMzAgNHY5Mk0zMzUgOHY4NE0zNDAgOXY4Mk0zNDUgN3Y4Nk0zNTAgN3Y4Nk0zNTUgNnY4OE0zNjAgNXY5ME0zNjUgNXY5ME0zNzAgM3Y5NE0zNzUgM3Y5NE0zODAgMnY5Nk0zODUgNnY4OE0zOTAgM3Y5NE0zOTUgN3Y4NiIvPjwvc3ZnPg==)"></div>
+<input aria-label="Posição do áudio — A demo pronta" type="range" min="0" max="36.35075" step="0.1" value="0"></div>
+<div class="times"><span class="now">0:00</span><span class="total"></span></div></div></div>
+<div role="status"></div></article>
+
+</div>
+<p class="note">Trechos publicados com autorização.</p>
+</div></section>
+<section class="light"><div class="wrap split">
+<img loading="lazy" src="assets/fones.webp" alt="Fones de ouvido sobre a letra manuscrita de uma música">
+<div><div class="kicker">Para quem é</div><h2>Por onde você quer começar?</h2>
+<ul><li>Você canta e quer uma música própria para o seu repertório.</li>
+<li>Você compõe e quer ouvir sua letra cantada.</li>
+<li>Você tem um tema, uma oração ou um áudio no celular e quer transformar essa ideia em música.</li>
+<li>Você quer levar uma demo a um produtor, ao ministério de louvor ou ao estúdio.</li></ul></div>
+</div></section>
+<section id="processo"><div class="wrap">
+<div class="kicker">Como funciona</div><h2>Da ideia à sua <em>primeira versão</em></h2>
+<div class="steps">
+<div><b>01</b><h3>Conte sua ideia</h3><p>Envie a letra e a guia, se tiver. Uma mensagem contando o que você quer dizer já é um bom começo.</p></div>
+<div><b>02</b><h3>Escolhemos o estilo</h3><p>Conversamos sobre o clima da música, o tipo de voz e os instrumentos que você imagina.</p></div>
+<div><b>03</b><h3>Ouça a demo</h3><p>Preparo uma versão com voz e arranjo para você avaliar. A entrega inclui uma rodada de ajustes combinados.</p></div>
+</div>
+<aside><strong>Como preparo a sua música</strong><br>Trabalho individualmente. Faço a direção musical e a edição digital. A voz e o acompanhamento são gerados com inteligência artificial (IA). Antes da contratação, explico como funciona esse processo e o que está incluído na demo.</aside>
+</div></section>
+<section id="faq" class="light"><div class="wrap"><h2>Dúvidas frequentes</h2>
+<details><summary>Preciso ter uma melodia?</summary><p>Não. Você pode partir de uma ideia ou de um tema. Se já tiver uma melodia em mente, pode mandar até um assobio gravado no celular.</p></details>
+<details><summary>Posso enviar só a letra?</summary><p>Sim. Para começar a conversa, basta um trecho. Se ainda não escreveu, conte a história que gostaria de cantar.</p></details>
+<details><summary>Qual é o prazo?</summary><p>Depende do material e da minha agenda. Combino a data de entrega com você antes da contratação.</p></details>
+<details><summary>Tem ajuste?</summary><p>Sim. Depois de ouvir a demo, reúna seus comentários para uma rodada de ajustes dentro do que combinamos.</p></details>
+<details><summary>Os direitos da composição continuam meus?</summary><p>Sim. Você mantém os direitos que já possui sobre sua letra e melodia. Se criarmos material novo, combinamos os créditos e as condições de uso da demo antes de começar.</p></details>
+<details><summary>Como peço orçamento?</summary><p>Fale comigo pelo WhatsApp e conte o que você já tem. Depois de avaliar a ideia, a letra ou o áudio, envio o orçamento na conversa. Você pode adaptar a mensagem pronta se ainda não tiver letra.</p></details>
+</div></section>
+<section id="contato"><div class="wrap split">
+<div><h2>Vamos produzir <em>seu louvor?</em></h2><p>Me conte o que você imaginou. A letra completa pode ficar para depois.</p><a class="btn" href="https://wa.me/5531993746443?text=Oi%2C%20tenho%20uma%20letra%20e%20quero%20uma%20demo%20do%20meu%20louvor"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a></div>
+<img loading="lazy" src="assets/amanhecer.webp" alt="Celular e caneca diante das montanhas ao amanhecer"></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#logo"/></svg>Do papel ao som</a><span>Demos para compositores · Atendimento online</span></div></footer>
+<div id="fixo" hidden><a class="btn" href="https://wa.me/5531993746443?text=Oi%2C%20tenho%20uma%20letra%20e%20quero%20uma%20demo%20do%20meu%20louvor"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a></div>
+<script>
+const hero=document.querySelector('#inicio'),bar=document.querySelector('#fixo');
+function updateBar(){bar.hidden=hero.getBoundingClientRect().bottom>0}
+updateBar();
+window.addEventListener('scroll',updateBar,{passive:true});
+window.addEventListener('resize',updateBar);
+const tracks=[...document.querySelectorAll('audio')];
+const clock=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+for(const audio of tracks){
+ const card=audio.closest('article'),get=q=>card.querySelector(q);
+ const title=get('h3').textContent+' — '+card.parentElement.getAttribute('aria-label'),btn=get('button'),slider=get('input'),error=get('[role=status]');
+ function sync(){
+  const time=audio.currentTime,total=Number.isFinite(audio.duration)?audio.duration:+slider.max;
+  slider.max=total;slider.value=time;
+  get('.wave').style.setProperty('--pos',100*time/total+'%');
+  get('.now').textContent=clock(time);get('.total').textContent=clock(total);
+  slider.setAttribute('aria-valuetext',clock(time)+' de '+clock(total));
+  btn.setAttribute('aria-label',(audio.paused?'Reproduzir ':'Pausar ')+title);
+  get('use').setAttribute('href',audio.paused?'#play':'#pause');
+ }
+ function solo(){tracks.forEach(a=>{if(a!==audio)a.pause()})}
+ btn.onclick=()=>{
+  if(!audio.paused){audio.pause();return}
+  solo();error.textContent='';
+  audio.play().catch(e=>{if(e.name!=='AbortError')error.textContent='Não foi possível tocar. Confira sua conexão e tente de novo.'});
+ };
+ audio.onplay=()=>{if(!audio.paused)solo();sync()};
+ slider.oninput=()=>{audio.currentTime=+slider.value;sync()};
+ for(const e of ['pause','ended','timeupdate','loadedmetadata','seeked'])audio.addEventListener(e,sync);
+ sync();audio.controls=false;get('.controls').hidden=false;
+}
+</script></body></html>
